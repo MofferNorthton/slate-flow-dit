@@ -1,0 +1,48 @@
+---
+name: Bug report / 问题反馈
+description: Report a problem while testing Slate Flow DIT
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么问题？
+      description: 请描述你看到的问题，以及你原本期待它怎么工作。
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows 版本
+      placeholder: 例如 Windows 11 23H2
+  - type: input
+    id: app-version
+    attributes:
+      label: Slate Flow DIT 版本
+      placeholder: 例如 V0.2
+  - type: input
+    id: storage
+    attributes:
+      label: 外部存储类型
+      placeholder: 例如 SD 卡 / U 盘 / 移动硬盘 / 读卡器
+  - type: input
+    id: source-size
+    attributes:
+      label: 源文件夹规模
+      placeholder: 例如 120 个文件，35GB
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 插入 U 盘
+        2. 选择某个源文件夹
+        3. 添加到队列
+        4. 开始拷卡
+        5. 出现问题
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图或报告
+      description: 如果方便，请拖入截图或复制报告里的错误信息。
