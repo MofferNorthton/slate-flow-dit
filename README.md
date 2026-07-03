@@ -30,6 +30,7 @@ Slate Flow DIT Portable/Slate Flow DIT.exe
 - 对复制结果做校验。
 - 根据素材类型分类，例如 Originals、Proxies、Audio、Stills、Docs、Other。
 - 支持拷卡模板，按项目、日期、卡号、摄影机、操作员、备注等模块生成目录结构。
+- 支持自定义摄影机、操作员，并在下次启动时保留。
 - 支持暗色 / 浅色界面切换。
 - 生成基础报告，方便检查拷卡结果。
 
